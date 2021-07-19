@@ -1,0 +1,73 @@
+&grid
+    nx = 48
+    ny = 48
+    nz = 24
+    lx = 4.0
+    lz = 2.0
+/
+
+&physics
+    forcing = 1
+    re = 628.3185307179584
+/
+
+&symmetries
+    rz = .true.
+    sx = .true.
+/
+
+&initiation
+    ic = 0
+/
+
+&output
+    i_print_stats = 1
+    i_save_fields = -1
+/
+
+&time_stepping
+    dt = 0.02
+    implicitness = 0.5
+    steptol = 1e-09
+    ncorr = 10
+    integrate_invariant = .true.
+    adaptive_dt = .false.
+/
+
+&termination
+    i_finish = 1200
+/
+
+&newton_params
+    ms = 1
+    mgmres = 50
+    nits = 50
+    rel_err = 1e-09
+    del = -1.0
+    mndl = 1e-11
+    mxdl = 10000000.0
+    gtol = 0.001
+    epsj = 1e-11
+/
+
+&arnoldi_params
+    ncgd = 5
+    aits = 100
+    abs_err = 1e-09
+    epsa = 1e-06
+/
+
+&debugging
+/
+
+&projection
+/
+
+&lyapunov
+/
+
+&invariants
+    find_period = .true.
+    periods(:) = 40.778133645438366
+    ndtss = -1
+/
